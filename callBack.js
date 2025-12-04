@@ -12,6 +12,9 @@ function fun3(){
 fun1(fun2);
 fun3();
 
+console.log("Tessting");
+
+
 
 // function getUserDetails(userId, getSubDetails){
 //     console.log("getting Sudject details with userId: ", userId);
